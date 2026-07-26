@@ -1,0 +1,4 @@
+@EndUserText.label: 'Expense Approval Simulation Service'
+define service ZakaUI_EXPENSE_SERVICE {
+  expose ZAKAI_EXPENSE_API;
+}

@@ -1,0 +1,11 @@
+unmanaged implementation in class ZBP_AKAI_EXPENSE_API unique;
+strict (2);
+
+define behavior for ZAKAI_EXPENSE_API alias ExpenseApi
+lock master
+authorization master ( instance )
+{
+  static action SimulateApproval
+    parameter ZAKAI_EXPENSE_INPUT
+    result [1] ZAKAI_EXPENSE_RESULT;
+}

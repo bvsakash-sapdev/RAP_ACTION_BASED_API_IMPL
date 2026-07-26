@@ -1,0 +1,5 @@
+CLASS zbp_akai_expense_api DEFINITION PUBLIC ABSTRACT FINAL FOR BEHAVIOR OF zakai_expense_api.
+ENDCLASS.
+
+CLASS zbp_akai_expense_api IMPLEMENTATION.
+ENDCLASS.
